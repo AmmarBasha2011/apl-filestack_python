@@ -1,0 +1,20 @@
+{
+  "name": "filestack_python",
+  "package": "filestack-python",
+  "version": "1.0.0",
+  "title": "مكتبة filestack_python — مكتبة filestack للغة APL للغة APL",
+  "description": "مكتبة filestack للغة APL. كلمات عربية للغة APL تلف حزمة filestack.",
+  "entry": "filestack_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "filestack-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "filestack_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-filestack_python"
+}
